@@ -146,3 +146,7 @@ Skipped: Dracula (3 variants), Solarized, Catppuccin and Gruvbox are already on 
 ## License
 
 MIT — upstream Obsidian themes keep their own licenses (see SOURCES.md for repos).
+
+---
+
+Made by [Al-Hassan Abdel-Raouf](https://alhassan.raoufs.me/work/paseo-themes). More Paseo plugins: [Paseo Remote Editor](https://github.com/alhassanaraouf/paseo-remote-editor) · [Paseo ACP Manager](https://github.com/alhassanaraouf/paseo-acp-manager) · [Paseo Command Code Provider](https://github.com/alhassanaraouf/paseo-commandcode-provider). If this one helps, a ⭐ helps others find it.
